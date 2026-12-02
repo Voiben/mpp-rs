@@ -1,0 +1,6 @@
+﻿mpp-rs 0.1.0
+Package : mpp-rs-0.1.0-win64
+Built   : 2026-12-02 15:00:39
+Rust    : cargo 1.100.1 (3acc79c0c 2026-11-05)
+Target  : x86_64-pc-windows-gnu
+Template: not included

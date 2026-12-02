@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 2,
+  "appVersion": "0.1.0",
+  "id": "project-xml",
+  "name": "template",
+  "package": "",
+  "startDate": "2026-11-01",
+  "calendar": {
+    "workDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "holidays": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "level": 0,
+      "kind": "summary",
+      "name": "TIẾN ĐỘ THI CÔNG HỆ THỐNG CƠ ĐIỆN - TỔ HỢP CT1, CT2, CT3 HẢI PHÒNG",
+      "durationDays": 55,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t2",
+      "level": 1,
+      "kind": "summary",
+      "name": "1. GIAI ĐOẠN CHUẨN BỊ",
+      "durationDays": 45,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t3",
+      "level": 2,
+      "kind": "task",
+      "name": "1.1 Bàn giao mặt bằng, thiết lập lán trại, kho bãi",
+      "durationDays": 10,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t4",
+      "level": 2,
+      "kind": "task",
+      "name": "1.2 Trình duyệt hồ sơ vật tư, thiết bị chính",
+      "durationDays": 20,
+      "links": [
+        {
+          "fromId": "t3",
+          "type": "SF",
+          "lag": 0
+        }
+      ],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t5",
+      "level": 2,
+      "kind": "task",
+      "name": "1.3 Trình duyệt bản vẽ thi công Shop Drawing",
+      "durationDays": 30,
+      "links": [
+        {
+          "fromId": "t6",
+          "type": "SF",
+          "lag": 5
+        }
+      ],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t6",
+      "level": 2,
+      "kind": "task",
+      "name": "1.4 Đặt hàng, sản xuất và tập kết vật tư đợt 1",
+      "durationDays": 30,
+      "links": [
+        {
+          "fromId": "t3",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t7",
+      "level": 1,
+      "kind": "summary",
+      "name": "2. THI CÔNG PHẦN NGẦM (TẦNG HẦM)",
+      "durationDays": 40,
+      "links": [
+        {
+          "fromId": "t3",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t8",
+      "level": 2,
+      "kind": "task",
+      "name": "2.1 Lắp đặt ống luồn, sleeve xuyên dầm sàn, tường vây",
+      "durationDays": 25,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t9",
+      "level": 2,
+      "kind": "task",
+      "name": "2.2 Lắp đặt hệ thống tiếp địa và chống sét ngầm",
+      "durationDays": 20,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t10",
+      "level": 2,
+      "kind": "task",
+      "name": "2.3 Lắp đặt hệ thống trục chính cấp thoát nước ngầm",
+      "durationDays": 40,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t11",
+      "level": 2,
+      "kind": "task",
+      "name": "2.4 Lắp đặt thang máng cáp, khay cáp tầng hầm",
+      "durationDays": 35,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t12",
+      "level": 2,
+      "kind": "task",
+      "name": "2.5 Lắp đặt đường ống gió, quạt hút/cấp khí tầng hầm",
+      "durationDays": 40,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t13",
+      "level": 2,
+      "kind": "task",
+      "name": "2.6 Lắp đặt hệ thống đường ống PCCC sprinkler hầm",
+      "durationDays": 40,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t14",
+      "level": 2,
+      "kind": "task",
+      "name": "2.7 Lắp đặt thiết bị phòng bơm (cấp nước, thoát nước, PCCC)",
+      "durationDays": 35,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t15",
+      "level": 2,
+      "kind": "task",
+      "name": "2.8 Kéo cáp điện động lực, tủ điện tổng tầng hầm",
+      "durationDays": 35,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t16",
+      "level": 1,
+      "kind": "summary",
+      "name": "3. THI CÔNG PHẦN THƯƠNG MẠI DỊCH VỤ (KHỐI ĐẾ)",
+      "durationDays": 45,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t17",
+      "level": 2,
+      "kind": "task",
+      "name": "3.1 Đặt ống chờ, ống luồn âm sàn khối đế",
+      "durationDays": 25,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t18",
+      "level": 2,
+      "kind": "task",
+      "name": "3.2 Lắp đặt hệ thống trục đứng (Riser điện, nước, HVAC, PCCC)",
+      "durationDays": 35,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t19",
+      "level": 2,
+      "kind": "task",
+      "name": "3.3 Thi công hệ thống máng cáp, ống cấp thoát nước ngang",
+      "durationDays": 45,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t20",
+      "level": 2,
+      "kind": "task",
+      "name": "3.4 Thi công hệ thống ống gió, điều hòa thông gió khối TMDV",
+      "durationDays": 45,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t21",
+      "level": 2,
+      "kind": "task",
+      "name": "3.5 Thi công hệ thống báo cháy, chữa cháy tự động",
+      "durationDays": 40,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t22",
+      "level": 2,
+      "kind": "task",
+      "name": "3.6 Lắp đặt tủ điện, kéo rải cáp, đấu nối tủ tầng",
+      "durationDays": 35,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t23",
+      "level": 2,
+      "kind": "task",
+      "name": "3.7 Lắp đặt thiết bị hoàn thiện (đèn, công tắc, miệng gió, TBVS)",
+      "durationDays": 30,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t24",
+      "level": 1,
+      "kind": "summary",
+      "name": "4. THI CÔNG TÒA CT1 (VĂN PHÒNG)",
+      "durationDays": 50,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t25",
+      "level": 2,
+      "kind": "task",
+      "name": "4.1 Lắp đặt ống âm sàn, sleeve xuyên sàn theo kết cấu",
+      "durationDays": 40,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t26",
+      "level": 2,
+      "kind": "task",
+      "name": "4.2 Lắp đặt hệ thống trục đứng cơ điện tòa CT1",
+      "durationDays": 45,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t27",
+      "level": 2,
+      "kind": "task",
+      "name": "4.3 Lắp đặt hệ thống đường ống phân phối ngang các tầng",
+      "durationDays": 50,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t28",
+      "level": 2,
+      "kind": "task",
+      "name": "4.4 Thi công hệ thống điện nhẹ (LAN, TEL, Camera, PA)",
+      "durationDays": 45,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t29",
+      "level": 2,
+      "kind": "task",
+      "name": "4.5 Kéo cáp động lực, lắp đặt tủ điện phân phối tầng",
+      "durationDays": 35,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t30",
+      "level": 2,
+      "kind": "task",
+      "name": "4.6 Lắp đặt thiết bị hoàn thiện (đèn, ổ cắm, miệng gió, đầu phun)",
+      "durationDays": 35,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t31",
+      "level": 1,
+      "kind": "summary",
+      "name": "5. THI CÔNG TÒA CT2 (CĂN HỘ)",
+      "durationDays": 55,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t32",
+      "level": 2,
+      "kind": "task",
+      "name": "5.1 Lắp đặt ống âm sàn, sleeve xuyên sàn bê tông",
+      "durationDays": 45,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t33",
+      "level": 2,
+      "kind": "task",
+      "name": "5.2 Lắp đặt hệ thống trục đứng cấp thoát nước, điện, PCCC",
+      "durationDays": 50,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t34",
+      "level": 2,
+      "kind": "task",
+      "name": "5.3 Thi công mạng đường ống, dây dẫn trong căn hộ",
+      "durationDays": 55,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t35",
+      "level": 2,
+      "kind": "task",
+      "name": "5.4 Kéo dải cáp, lắp đặt tủ điện căn hộ",
+      "durationDays": 40,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t36",
+      "level": 2,
+      "kind": "task",
+      "name": "5.5 Lắp đặt thiết bị nội bộ căn hộ (thiết bị điện, điều hòa, TBVS)",
+      "durationDays": 40,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t37",
+      "level": 1,
+      "kind": "summary",
+      "name": "6. THI CÔNG TÒA CT3 (KHÁCH SẠN)",
+      "durationDays": 50,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t38",
+      "level": 2,
+      "kind": "task",
+      "name": "6.1 Lắp đặt ống âm sàn, sleeve xuyên sàn",
+      "durationDays": 45,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t39",
+      "level": 2,
+      "kind": "task",
+      "name": "6.2 Lắp đặt hệ thống trục đứng (điện, HVAC, PCCC, nước)",
+      "durationDays": 50,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t40",
+      "level": 2,
+      "kind": "task",
+      "name": "6.3 Thi công hệ thống điện nhẹ chuyên dụng (Access Control, RCU)",
+      "durationDays": 45,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t41",
+      "level": 2,
+      "kind": "task",
+      "name": "6.4 Thi công hệ thống HVAC, cấp gió tươi, hút khí hành lang/phòng",
+      "durationDays": 50,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t42",
+      "level": 2,
+      "kind": "task",
+      "name": "6.5 Lắp đặt tủ điện tầng, kéo rải cáp, đấu nối hoàn thiện",
+      "durationDays": 35,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t43",
+      "level": 2,
+      "kind": "task",
+      "name": "6.6 Lắp đặt thiết bị hoàn thiện phòng khách sạn",
+      "durationDays": 35,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t44",
+      "level": 1,
+      "kind": "summary",
+      "name": "7. T&C, CHẠY THỬ VÀ NGHIỆM THU BÀN GIAO",
+      "durationDays": 15,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t45",
+      "level": 2,
+      "kind": "task",
+      "name": "7.1 Kiểm tra đo đạc cách điện, thông mạch hệ thống điện",
+      "durationDays": 15,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t46",
+      "level": 2,
+      "kind": "task",
+      "name": "7.2 Thử áp lực, súc xả hệ thống đường ống cấp thoát nước, PCCC",
+      "durationDays": 15,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t47",
+      "level": 2,
+      "kind": "task",
+      "name": "7.3 Chạy thử đơn động các hệ thống bơm, quạt, điều hòa không khí",
+      "durationDays": 15,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t48",
+      "level": 2,
+      "kind": "task",
+      "name": "7.4 Chạy thử liên động hệ thống MEP và hệ thống PCCC",
+      "durationDays": 10,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t49",
+      "level": 2,
+      "kind": "task",
+      "name": "7.5 Nghiệm thu PCCC với cơ quan Cảnh sát PCCC",
+      "durationDays": 15,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t50",
+      "level": 2,
+      "kind": "task",
+      "name": "7.6 Nghiệm thu bàn giao đưa vào sử dụng với Chủ đầu tư",
+      "durationDays": 10,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    }
+  ],
+  "resources": [],
+  "baselines": [],
+  "progressHistory": [],
+  "resourceChart": null,
+  "timeline": null
+}

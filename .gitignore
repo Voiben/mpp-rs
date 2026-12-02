@@ -1,0 +1,15 @@
+# Build artefacts
+/target
+/tools
+/java-bridge/lib
+/java-bridge/target
+
+# Runtime output
+/out
+
+# User data: .mpp templates contain real project data
+/templates/*.mpp
+
+# Local env
+*.log
+__pycache__/

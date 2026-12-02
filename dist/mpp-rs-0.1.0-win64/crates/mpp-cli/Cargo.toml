@@ -1,0 +1,15 @@
+[package]
+name = "mpp-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "mpp-rs"
+path = "src/main.rs"
+
+[dependencies]
+mpp-core.workspace = true
+mpp-io.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true

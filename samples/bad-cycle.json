@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "appVersion": "0.1.0",
+  "id": "qa-bad-cycle",
+  "name": "QA — Vòng lặp liên kết (phải bị từ chối)",
+  "package": "QA",
+  "startDate": "2026-12-01",
+  "calendar": {
+    "workDays": [1, 2, 3, 4, 5],
+    "holidays": []
+  },
+  "tasks": [
+    {
+      "id": "a",
+      "level": 0,
+      "kind": "task",
+      "name": "A (chờ C)",
+      "durationDays": 2,
+      "links": [{ "fromId": "c", "type": "FS", "lag": 0 }],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "b",
+      "level": 0,
+      "kind": "task",
+      "name": "B (chờ A)",
+      "durationDays": 2,
+      "links": [{ "fromId": "a", "type": "FS", "lag": 0 }],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "c",
+      "level": 0,
+      "kind": "task",
+      "name": "C (chờ B)",
+      "durationDays": 2,
+      "links": [{ "fromId": "b", "type": "FS", "lag": 0 }],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    }
+  ],
+  "resources": [],
+  "baselines": [],
+  "progressHistory": [],
+  "resourceChart": { "code": "ALL" },
+  "timeline": { "zoom": "week" }
+}

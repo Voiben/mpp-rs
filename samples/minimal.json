@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "appVersion": "0.1.0",
+  "id": "qa-minimal",
+  "name": "QA — Dự án tối giản",
+  "package": "QA",
+  "startDate": "2026-12-01",
+  "calendar": {
+    "workDays": [1, 2, 3, 4, 5],
+    "holidays": []
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "level": 0,
+      "kind": "task",
+      "name": "Việc A",
+      "durationDays": 2,
+      "links": [],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t2",
+      "level": 0,
+      "kind": "task",
+      "name": "Việc B",
+      "durationDays": 3,
+      "links": [{ "fromId": "t1", "type": "FS", "lag": 1 }],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    },
+    {
+      "id": "t3",
+      "level": 0,
+      "kind": "milestone",
+      "name": "Mốc hoàn thành",
+      "durationDays": 0,
+      "links": [{ "fromId": "t2", "type": "FS", "lag": 0 }],
+      "resources": [],
+      "percentComplete": 0.0,
+      "note": ""
+    }
+  ],
+  "resources": [],
+  "baselines": [],
+  "progressHistory": [],
+  "resourceChart": { "code": "ALL" },
+  "timeline": { "zoom": "week" }
+}
