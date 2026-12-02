@@ -1,0 +1,61 @@
+name: Build mpp-rs (Windows x64)
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: windows-latest
+    strategy:
+      matrix:
+        rust: [stable]
+    steps:
+      - uses: actions/checkout@v4
+      
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-pc-windows-msvc
+      
+      - uses: Swatinem/rust-cache@v2
+      
+      - name: Build release
+        run: cargo build --release --verbose
+      
+      - name: Run tests (lib only, no linking)
+        run: cargo test --lib --verbose
+      
+      - name: Create dist dir
+        run: |
+          mkdir -p dist
+          $date = Get-Date -Format "yyyy-MM-dd"
+          "0.1.0" | Out-File -Encoding UTF8 dist/VERSION.txt
+          "Built: $date`nCommit: ${{ github.sha }}" | Out-File -Encoding UTF8 dist/BUILD.txt
+      
+      - name: Copy binary to dist
+        run: |
+          Copy-Item "target\release\mpp-rs.exe" -Destination "dist\mpp-rs.exe"
+      
+      - name: Create release artifact
+        run: |
+          $version = "0.1.0"
+          $zip = "mpp-rs-$version-win64-${{ github.sha }}.zip"
+          Compress-Archive -Path dist/* -DestinationPath $zip
+          Write-Host "Created: $zip"
+      
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: mpp-rs-win64-${{ github.sha }}
+          path: mpp-rs-*.zip
+          retention-days: 30
+      
+      - name: Create Release (on tag)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v1
+        with:
+          files: mpp-rs-*.zip
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
